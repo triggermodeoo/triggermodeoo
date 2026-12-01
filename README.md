@@ -1,16 +1,13 @@
-## Hi there 👋
+### just triggermodeoo, writing code 👋
 
-<!--
-**triggermodeoo/triggermodeoo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CS student passionate about algorithms, Linux, and open-source tools. Based in Thailand.
 
-Here are some ideas to get you started:
+- keeps notes about algorithms that will never be published
+- shipping small and often
+- reach me at **@triggermodeoo** on GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=triggermodeoo&layout=compact&langs_count=8&hide_border=true&theme=synthwave" alt="Top languages" />
+
+<img width="99%" src="https://github-readme-activity-graph.vercel.app/graph?username=triggermodeoo&hide_border=true&theme=xcode" alt="Contribution graph" />
+
+<img src="https://img.shields.io/badge/Python-39d353?style=for-the-badge&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Java-39d353?style=for-the-badge&logoColor=white" alt="Java" /> <img src="https://img.shields.io/badge/Git-39d353?style=for-the-badge&logoColor=white" alt="Git" /> <img src="https://img.shields.io/badge/Linux-39d353?style=for-the-badge&logoColor=white" alt="Linux" /> <img src="https://img.shields.io/badge/C%2B%2B-39d353?style=for-the-badge&logoColor=white" alt="C++" />
